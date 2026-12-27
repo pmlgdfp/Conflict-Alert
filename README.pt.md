@@ -6,6 +6,14 @@ Aviso de conflito entre dois aviões.
 
 ![Conflict Alert](images/conflict-alert.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`Conflict-Alert-Setup.exe`](download/Conflict-Alert-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Conflict-Alert.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRSTCA` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 O **Conflict Alert** avisa quando dois aviões perdem, ou vão perder, a separação.
