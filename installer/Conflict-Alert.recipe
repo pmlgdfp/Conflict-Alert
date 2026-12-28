@@ -1,0 +1,7 @@
+block CONFLICT-ALERT
+lines TopSky.dll TopSkySettingsLocal.txt
+STCA_Uncontrolled=1
+STCA_AlertSound=1
+STCA_UseCFL=0
+STCA_LinPred_PredictionTime=80
+end

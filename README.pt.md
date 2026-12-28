@@ -63,6 +63,16 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 1. Fecha o EuroScope.
 2. Copia **Conflict-Alert.dll** para a pasta **Plugins** do pacote da tua vACC. Não mudes o nome do ficheiro: é o nome que diz ao plugin que parte tem de ligar.
 
+### Linhas das definições
+
+Só à mão. O rápido e o instalador já as juntam.
+
+Assim o TopSky toca um som, avisa também entre aviões que ninguém controla e olha para os próximos 80 segundos.
+
+| Ficheiro | Onde | O que escrever |
+|---|---|---|
+| `TopSkySettingsLocal.txt` (pasta do TopSky) | No princípio | `STCA_AlertSound=1` `STCA_Uncontrolled=1` `STCA_UseCFL=0` `STCA_LinPred_PredictionTime=80` |
+
 ### Ligar o plugin no EuroScope
 
 Só no modo normal e à mão. O rápido já faz isto.
