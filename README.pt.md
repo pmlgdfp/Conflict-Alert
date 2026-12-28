@@ -2,13 +2,15 @@
 
 Aviso de conflito entre dois aviões.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Conflict-Alert-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Conflict-Alert/releases/latest) · [Manual em PDF](manual/Conflict-Alert-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Conflict-Alert/total?label=downloads)
 
 ![Conflict Alert](images/conflict-alert.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Conflict-Alert-Quick.exe`](download/Conflict-Alert-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Conflict-Alert-Quick.exe`](https://github.com/pmlgdfp/Conflict-Alert/releases/latest/download/Conflict-Alert-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRSTCA` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ O **Conflict Alert** avisa quando dois aviões perdem, ou vão perder, a separa�
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Conflict-Alert/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Conflict-Alert-Quick.exe`](download/Conflict-Alert-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Conflict-Alert-Setup.exe`](download/Conflict-Alert-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Conflict-Alert.zip`](download/Conflict-Alert.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Conflict-Alert.dll`](download/Conflict-Alert.dll?raw=true) | Só o plugin. |
+| [`Conflict-Alert-Quick.exe`](https://github.com/pmlgdfp/Conflict-Alert/releases/latest/download/Conflict-Alert-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Conflict-Alert-Setup.exe`](https://github.com/pmlgdfp/Conflict-Alert/releases/latest/download/Conflict-Alert-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Conflict-Alert.zip`](https://github.com/pmlgdfp/Conflict-Alert/releases/latest/download/Conflict-Alert.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Conflict-Alert.dll`](https://github.com/pmlgdfp/Conflict-Alert/releases/latest/download/Conflict-Alert.dll) | Só o plugin. |
 
 ### Rápido
 
